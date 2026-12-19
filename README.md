@@ -162,4 +162,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Issues and pull requests are welcome.
 
 ## License
 
-MIT © Romeoxrizz. See [LICENSE](LICENSE).
+MIT © Udit Vashisht. See [LICENSE](LICENSE).
